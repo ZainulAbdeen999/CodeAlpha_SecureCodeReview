@@ -1,0 +1,28 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node (scratch installs used to reproduce the lint scan)
+node_modules/
+npm-debug.log*
+*.log
+
+# Local scratch copies of the target source used while linting
+tools/scratch/
+tools/src/
+
+# Python helpers
+__pycache__/
+*.pyc
+.venv/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
